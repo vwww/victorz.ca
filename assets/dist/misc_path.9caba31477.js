@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkvwww=self.rspackChunkvwww||[]).push([[82],{34(n,e,t){var s=t(2),r=t(35),a=t.n(r);let c=s.d("pathSVG");c.addEventListener("load",()=>{a()(c,{zoomEnabled:!0,controlIconsEnabled:!0,fit:!0,center:!0})})}},function(n){n.O(0,[0,2,25],function(){return n(n.s=34)}),n.O()}]);
